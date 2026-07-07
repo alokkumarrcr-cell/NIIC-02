@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navodaya Innovation & Incubation Centre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-elevate>
+    <a class="brand" href="#home" aria-label="Navodaya Innovation & Incubation Centre home">
+      <span class="brand-mark" id="brandMark"><img src="assets/navodaya-logo-transparent.png" alt=""></span>
+      <span>
+        <strong id="brandName">Navodaya Innovation & Incubation Centre</strong>
+        <small id="brandSubline">Ideas to impact</small>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a class="admin-link" href="#admin">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="assets/innovation-hero.png" alt="Students collaborating in a modern innovation lab">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Innovation, incubation, entrepreneurship</p>
+        <h1 id="heroTitle">Navodaya Innovation & Incubation Centre</h1>
+        <p class="typed-line" aria-live="polite"><span id="typedText"></span><span class="cursor"></span></p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <a class="btn secondary" href="#contact">Partner With Us</a>
+        </div>
+      </div>
+      <div class="hero-stats reveal" aria-label="Centre highlights">
+        <article><strong id="statProjects">18</strong><span>Projects incubated</span></article>
+        <article><strong id="statMentors">12</strong><span>Mentors onboard</span></article>
+        <article><strong id="statEvents">36</strong><span>Innovation sessions</span></article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow">About the centre</p>
+        <h2>Where student curiosity becomes practical innovation.</h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-copy reveal">
+          <p id="missionText">Our mission is to identify promising ideas, mentor student innovators, and help teams transform prototypes into meaningful solutions for communities, schools, and local industries.</p>
+          <p id="visionText">We envision a collaborative campus ecosystem where research, design, entrepreneurship, and social impact move together.</p>
+        </div>
+        <div class="values-grid reveal" id="valuesGrid"></div>
+      </div>
+      <div class="team-strip reveal" id="teamGrid" aria-label="Team members"></div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-head reveal">
+        <p class="eyebrow">Featured projects</p>
+        <h2>Prototype, validate, launch.</h2>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Bring an idea, challenge, or collaboration brief.</h2>
+        <p id="contactIntro">Reach the centre team for project mentoring, events, incubation support, and partnership opportunities.</p>
+        <div class="contact-list">
+          <a id="contactEmail" href="mailto:innovation@navodaya.edu">innovation@navodaya.edu</a>
+          <a id="contactPhone" href="tel:+919876543210">+91 98765 43210</a>
+          <span id="contactAddress">Navodaya Campus, Innovation Block</span>
+        </div>
+        <div class="social-links" id="socialLinks"></div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <label>
+          <span>Name</span>
+          <input name="name" type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input name="email" type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" placeholder="Tell us about your idea or request" required></textarea>
+        </label>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+      <div class="map-panel reveal" aria-label="Map preview">
+        <div class="map-grid"></div>
+        <span>Navodaya Campus</span>
+      </div>
+    </section>
+
+    <section class="admin-shell section" id="admin">
+      <div class="section-head reveal">
+        <p class="eyebrow">Admin panel</p>
+        <h2>Manage public content.</h2>
+      </div>
+      <div class="admin-auth reveal" id="adminAuth">
+        <form class="login-card" id="loginForm">
+          <div>
+            <p class="eyebrow">Secure access</p>
+            <h3>Admin Login</h3>
+          </div>
+          <label>
+            <span>Username</span>
+            <input name="username" type="text" autocomplete="username" placeholder="admin" required>
+          </label>
+          <label>
+            <span>Password</span>
+            <input name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+          </label>
+          <button class="btn primary" type="submit">Login</button>
+          <button class="text-button" id="forgotPassword" type="button">Forgot password?</button>
+          <p class="form-status" id="loginStatus" role="status"></p>
+        </form>
+        <div class="recovery-card" id="recoveryCard" hidden>
+          <h3>Password Recovery</h3>
+          <p>This static demo cannot send email. Use the default recovery credentials or reset this browser's admin password.</p>
+          <p><strong>Username:</strong> admin<br><strong>Default password:</strong> niic2026</p>
+          <button class="btn secondary dark" id="resetPassword" type="button">Reset to Default Password</button>
+        </div>
+      </div>
+      <div class="admin-layout reveal locked" id="adminWorkspace">
+        <aside class="admin-sidebar">
+          <button class="admin-tab active" data-tab="identity" type="button">Identity</button>
+          <button class="admin-tab" data-tab="aboutAdmin" type="button">About</button>
+          <button class="admin-tab" data-tab="projectsAdmin" type="button">Projects</button>
+          <button class="admin-tab" data-tab="teamAdmin" type="button">Team</button>
+          <button class="admin-tab" data-tab="contactAdmin" type="button">Contact</button>
+          <button class="admin-tab" data-tab="accountAdmin" type="button">Account</button>
+          <button class="admin-tab logout-tab" id="logoutAdmin" type="button">Logout</button>
+        </aside>
+        <div class="admin-panel">
+          <form class="admin-view active" id="identity" data-admin-form>
+            <div class="field-row">
+              <label>Centre name<input data-field="centreName" type="text"></label>
+              <label>Tagline<input data-field="tagline" type="text"></label>
+            </div>
+            <label>Typed messages<textarea data-field="typedMessages" rows="3"></textarea></label>
+            <div class="field-row">
+              <label>Projects count<input data-field="stats.projects" type="number" min="0"></label>
+              <label>Mentors count<input data-field="stats.mentors" type="number" min="0"></label>
+              <label>Sessions count<input data-field="stats.events" type="number" min="0"></label>
+            </div>
+            <label class="file-control">Logo upload<input id="logoUpload" type="file" accept="image/*"></label>
+            <button class="btn primary" type="submit">Save Identity</button>
+          </form>
+
+          <form class="admin-view" id="aboutAdmin" data-admin-form>
+            <label>Mission<textarea data-field="mission" rows="4"></textarea></label>
+            <label>Vision<textarea data-field="vision" rows="4"></textarea></label>
+            <label>Focus values <small>One per line</small><textarea data-field="values" rows="5"></textarea></label>
+            <button class="btn primary" type="submit">Save About</button>
+          </form>
+
+          <div class="admin-view" id="projectsAdmin">
+            <form id="projectForm" class="inline-editor">
+              <input name="title" type="text" placeholder="Project title" required>
+              <input name="tag" type="text" placeholder="Category" required>
+              <textarea name="description" rows="3" placeholder="Project description" required></textarea>
+              <button class="btn primary" type="submit">Add Project</button>
+            </form>
+            <div class="admin-list" id="projectAdminList"></div>
+          </div>
+
+          <div class="admin-view" id="teamAdmin">
+            <form id="teamForm" class="inline-editor">
+              <input name="name" type="text" placeholder="Member name" required>
+              <input name="role" type="text" placeholder="Role" required>
+              <button class="btn primary" type="submit">Add Member</button>
+            </form>
+            <div class="admin-list" id="teamAdminList"></div>
+          </div>
+
+          <form class="admin-view" id="contactAdmin" data-admin-form>
+            <label>Contact intro<textarea data-field="contact.intro" rows="3"></textarea></label>
+            <div class="field-row">
+              <label>Email<input data-field="contact.email" type="email"></label>
+              <label>Phone<input data-field="contact.phone" type="text"></label>
+            </div>
+            <label>Address<input data-field="contact.address" type="text"></label>
+            <label>Social links <small>Format: Label | URL</small><textarea data-field="social" rows="4"></textarea></label>
+            <button class="btn primary" type="submit">Save Contact</button>
+          </form>
+
+          <form class="admin-view" id="accountAdmin">
+            <div class="field-row">
+              <label>Username<input id="accountUsername" type="text" autocomplete="username" required></label>
+              <label>Current password<input id="currentPassword" type="password" autocomplete="current-password" required></label>
+            </div>
+            <div class="field-row">
+              <label>New password<input id="newPassword" type="password" autocomplete="new-password" minlength="6" required></label>
+              <label>Confirm new password<input id="confirmPassword" type="password" autocomplete="new-password" minlength="6" required></label>
+            </div>
+            <button class="btn primary" type="submit">Change Password</button>
+            <p class="form-status" id="accountStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Navodaya Innovation & Incubation Centre. Built for ideas that move.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
