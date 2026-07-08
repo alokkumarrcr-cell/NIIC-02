@@ -84,6 +84,15 @@ app.delete("/api/projects/:id", requireAdmin, async (req, res) => {
   await projects.deleteOne({ _id: new ObjectId(req.params.id) });
   res.json({ ok: true });
 });
+app.get("/", (req, res) => {
+  res.send("NIIC Backend is running successfully!");
+});
+
+await ensureAdmin();
+
+app.listen(port, () => {
+  console.log(`NIIC API running on http://127.0.0.1:${port}`);
+});
 
 app.post("/api/team", requireAdmin, async (req, res) => {
   const result = await team.insertOne({ ...req.body, createdAt: new Date() });
